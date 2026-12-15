@@ -1,0 +1,6 @@
+{
+  "appId": "com.musicvisualizer.studio",
+  "appName": "Music Visualizer Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
